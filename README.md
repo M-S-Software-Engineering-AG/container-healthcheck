@@ -25,7 +25,7 @@ HEALTHCHECK CMD ["/usr/local/bin/healthcheck", "http://localhost:8080/health"]
 
 ## Releases
 
-Pushes to `release/<major>.<minor>` are tagged automatically
-(`v<major>.<minor>.<patch>`); each tag builds, Trivy-scans and publishes the
+Every source change merged to `main` is tagged automatically by bumping the
+patch of the latest tag (`v<major>.<minor>.<patch>`); each tag builds, Trivy-scans and publishes the
 binaries via the shared
 [ci-workflows](https://github.com/M-S-Software-Engineering-AG/ci-workflows).
